@@ -1,0 +1,464 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: d38fb711997661a4b915259b65552521
+  m_Entries:
+  - m_Id: 1476452352
+    m_Key: title_game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784000
+    m_Key: title_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784001
+    m_Key: title_new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784002
+    m_Key: hud_coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784003
+    m_Key: hud_tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784004
+    m_Key: hud_room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784005
+    m_Key: room_hall_principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784006
+    m_Key: room_egito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784007
+    m_Key: tool_espanador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784008
+    m_Key: tool_esfregao
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784009
+    m_Key: tool_polidor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784010
+    m_Key: prompt_interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784011
+    m_Key: action_shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784012
+    m_Key: action_door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784013
+    m_Key: action_door_locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784014
+    m_Key: action_read
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784015
+    m_Key: shop_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784016
+    m_Key: shop_buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784017
+    m_Key: shop_upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784018
+    m_Key: shop_max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784019
+    m_Key: shop_level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784020
+    m_Key: ui_close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784021
+    m_Key: catalog_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784022
+    m_Key: catalog_locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784023
+    m_Key: catalog_locked_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784024
+    m_Key: completion_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784025
+    m_Key: completion_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784026
+    m_Key: completion_continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784027
+    m_Key: relic_vaso_grego_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784028
+    m_Key: relic_vaso_grego_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784029
+    m_Key: relic_busto_romano_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784030
+    m_Key: relic_busto_romano_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784031
+    m_Key: relic_sarcofago_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784032
+    m_Key: relic_sarcofago_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784033
+    m_Key: relic_mascara_funeraria_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784034
+    m_Key: relic_mascara_funeraria_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18724627210240
+    m_Key: shop_radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774498603008
+    m_Key: action_trash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774536351744
+    m_Key: hud_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774536351745
+    m_Key: hud_bag_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867305832448
+    m_Key: hud_combo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358400
+    m_Key: hud_catalog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358401
+    m_Key: hint_wrong_tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358402
+    m_Key: tool_vapor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358403
+    m_Key: item_radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358404
+    m_Key: item_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358405
+    m_Key: item_cleanspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358406
+    m_Key: item_movespeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358407
+    m_Key: item_coinmult
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358408
+    m_Key: item_detector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358409
+    m_Key: item_magnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358410
+    m_Key: item_bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358411
+    m_Key: preview_tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358412
+    m_Key: preview_radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358413
+    m_Key: preview_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358414
+    m_Key: preview_cleanspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358415
+    m_Key: preview_movespeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358416
+    m_Key: preview_coinmult
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358417
+    m_Key: preview_detector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358418
+    m_Key: preview_magnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358419
+    m_Key: preview_bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358420
+    m_Key: catalog_stats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358421
+    m_Key: toast_relic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358422
+    m_Key: toast_milestone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358423
+    m_Key: toast_milestone_sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358424
+    m_Key: toast_achievement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358425
+    m_Key: toast_wing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358426
+    m_Key: float_discover
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358427
+    m_Key: float_bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358428
+    m_Key: ach_first_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358429
+    m_Key: ach_clean_250
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358430
+    m_Key: ach_clean_1000
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358431
+    m_Key: ach_bags_10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358432
+    m_Key: ach_all_tools
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358433
+    m_Key: ach_first_relic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358434
+    m_Key: ach_all_relics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358435
+    m_Key: ach_radius_max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358436
+    m_Key: ach_room_done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358437
+    m_Key: relic_vaso_grego_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358438
+    m_Key: relic_busto_romano_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358439
+    m_Key: relic_sarcofago_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358440
+    m_Key: relic_mascara_funeraria_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505333854208
+    m_Key: title_load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185856
+    m_Key: confirm_new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185857
+    m_Key: confirm_yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185858
+    m_Key: confirm_no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185859
+    m_Key: hud_shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185860
+    m_Key: hud_hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185861
+    m_Key: item_remoteshop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185862
+    m_Key: preview_remoteshop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185863
+    m_Key: tab_achievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185864
+    m_Key: tab_relics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185865
+    m_Key: achievements_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185866
+    m_Key: ach_status_done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185867
+    m_Key: ach_status_locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 785576949243904
+    m_Key: room_medieval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 785576999575552
+    m_Key: room_natural
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165697048576
+    m_Key: relic_armadura_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797312
+    m_Key: relic_armadura_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797313
+    m_Key: relic_armadura_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797314
+    m_Key: relic_espada_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797315
+    m_Key: relic_espada_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797316
+    m_Key: relic_espada_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797317
+    m_Key: relic_fossil_trilobita_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797318
+    m_Key: relic_fossil_trilobita_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797319
+    m_Key: relic_fossil_trilobita_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797320
+    m_Key: relic_dente_trex_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797321
+    m_Key: relic_dente_trex_rarity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797322
+    m_Key: relic_dente_trex_desc
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6971311102686134483
+  references:
+    version: 2
+    RefIds:
+    - rid: 6971311102686134483
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795553734834

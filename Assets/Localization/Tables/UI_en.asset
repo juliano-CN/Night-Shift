@@ -1,0 +1,475 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: d38fb711997661a4b915259b65552521, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1476452352
+    m_Localized: 'Night Shift: Relic Cleaner'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784000
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784001
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784002
+    m_Localized: 'Coins: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784003
+    m_Localized: 'Tool: {0} (Lv {1}: x{3:0.0} coins, x{4:0.00} speed)  |  Radius
+      Lv {2}  [Shift / 1-4]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784004
+    m_Localized: '{0}: {1}% clean'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784005
+    m_Localized: Main Hall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784006
+    m_Localized: Ancient Egypt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784007
+    m_Localized: Duster / Vacuum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784008
+    m_Localized: Mop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784009
+    m_Localized: Polishing Cloth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784010
+    m_Localized: '[E] {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784011
+    m_Localized: Open equipment shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784012
+    m_Localized: Open the door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784013
+    m_Localized: 'Locked: clean this room to 100%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784014
+    m_Localized: Read the plaque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784015
+    m_Localized: Equipment Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784016
+    m_Localized: Buy ({0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784017
+    m_Localized: Upgrade ({0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784018
+    m_Localized: MAX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784019
+    m_Localized: Lv {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784020
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784021
+    m_Localized: Relic Catalog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784022
+    m_Localized: ???
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784023
+    m_Localized: Restore this relic to unlock its entry.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784024
+    m_Localized: Museum Restored!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784025
+    m_Localized: Every wing is spotless and every relic shines again. Thank you for
+      your night shift!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784026
+    m_Localized: Keep exploring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784027
+    m_Localized: Greek Amphora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784028
+    m_Localized: Amphorae like this stored and shipped wine and olive oil across
+      the Mediterranean. Their pointed bases let sailors stack them tightly in a
+      ship's hold.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784029
+    m_Localized: Roman Marble Bust
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784030
+    m_Localized: Romans carved portrait busts to honor ancestors and public figures.
+      The style called verism prized honest, lifelike features over idealized beauty.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784031
+    m_Localized: Egyptian Sarcophagus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784032
+    m_Localized: Egyptians believed a painted coffin protected the soul on its journey
+      to the afterlife. Its inscriptions were thought to work as magical spells.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784033
+    m_Localized: Golden Funerary Mask
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526784034
+    m_Localized: Funerary masks gave the deceased a divine, eternal face. Gold was
+      believed to be the flesh of the gods, which is why it was used for royal burials.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18724627210240
+    m_Localized: Cleaning Radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774498603008
+    m_Localized: Empty the bag (collect coins)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774536351744
+    m_Localized: 'Bag: {0:0.0}/{1:0}  ({2} coins pending)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337774536351745
+    m_Localized: Bag full! Empty it at a trash bin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867305832448
+    m_Localized: Combo x{0:0.00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358400
+    m_Localized: '[Tab] Catalog'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358401
+    m_Localized: 'Wrong tool! This dirt needs: {0} (key {1})'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358402
+    m_Localized: Steam Cleaner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358403
+    m_Localized: Cleaning Radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358404
+    m_Localized: Bag Capacity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358405
+    m_Localized: Cleaning Speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358406
+    m_Localized: Move Speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358407
+    m_Localized: Coin Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358408
+    m_Localized: Relic Detector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358409
+    m_Localized: Dirt Magnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358410
+    m_Localized: Vacuum Bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358411
+    m_Localized: "Coins x{0:0.0} \u2192 x{1:0.0}  |  Speed x{2:0.00} \u2192 x{3:0.00}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358412
+    m_Localized: "Radius {0:0.0} \u2192 {1:0.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358413
+    m_Localized: "Capacity {0:0} \u2192 {1:0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358414
+    m_Localized: "Speed x{0:0.00} \u2192 x{1:0.00}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358415
+    m_Localized: "Speed {0:0.0} \u2192 {1:0.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358416
+    m_Localized: "Coins x{0:0.00} \u2192 x{1:0.00}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358417
+    m_Localized: "Range {0:0} \u2192 {1:0} (0 = off)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358418
+    m_Localized: "Radius {0:0.0} \u2192 {1:0.0} (0 = off)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358419
+    m_Localized: "Auto-empty every {0:0}s \u2192 {1:0}s (0 = off)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358420
+    m_Localized: Relics {0}/{1}  |  Wings {2}/{3}  |  Achievements {4}/{5}  |  Coin
+      bonus x{6:0.00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358421
+    m_Localized: Relic restored!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358422
+    m_Localized: '{0}% clean!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358423
+    m_Localized: Bonus +{0} coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358424
+    m_Localized: Achievement unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358425
+    m_Localized: New wing unlocked!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358426
+    m_Localized: Something is buried here...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358427
+    m_Localized: 'Vacuum bot: +{0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358428
+    m_Localized: 'First delivery: empty the bag once'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358429
+    m_Localized: "Tidy up: clean 250 m\xB2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358430
+    m_Localized: "Deep clean: clean 1000 m\xB2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358431
+    m_Localized: 'Hard worker: empty the bag 10 times'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358432
+    m_Localized: 'Fully equipped: own every tool'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358433
+    m_Localized: 'First find: restore a relic'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358434
+    m_Localized: 'Curator: restore every relic'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358435
+    m_Localized: 'Wide reach: max cleaning radius'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358436
+    m_Localized: 'Spotless: finish a room'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358437
+    m_Localized: Common
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358438
+    m_Localized: Rare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358439
+    m_Localized: Epic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546867360358440
+    m_Localized: Legendary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505333854208
+    m_Localized: Load Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185856
+    m_Localized: Start a new game? Your current save will be deleted.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185857
+    m_Localized: Yes, start over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185858
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185859
+    m_Localized: 'Shop [B]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185860
+    m_Localized: Hold the left mouse button to clean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185861
+    m_Localized: Remote Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185862
+    m_Localized: "Open the shop anywhere (B): {0:0} \u2192 {1:0} (0 = off)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185863
+    m_Localized: Achievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185864
+    m_Localized: Back to relics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185865
+    m_Localized: Achievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185866
+    m_Localized: Unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563505384185867
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 785576949243904
+    m_Localized: Medieval Era
+    m_Metadata:
+      m_Items: []
+  - m_Id: 785576999575552
+    m_Localized: Natural History
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165697048576
+    m_Localized: Knight's Plate Armor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797312
+    m_Localized: Rare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797313
+    m_Localized: Full plate armor spread in the 15th century. A suit weighed roughly
+      20-25 kg, and a smith fitted each piece to a single knight so he could still
+      run, mount a horse and fight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797314
+    m_Localized: Medieval Longsword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797315
+    m_Localized: Epic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797316
+    m_Localized: Knightly swords were about a meter long yet weighed only 1-1.5 kg.
+      They were light and balanced for quick thrusts, nothing like the heavy clubs
+      of legend.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797317
+    m_Localized: Trilobite Fossil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797318
+    m_Localized: Common
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797319
+    m_Localized: Trilobites swam the oceans for about 270 million years before vanishing
+      roughly 252 million years ago. Their hard, segmented shells fossilized so well
+      that over 20,000 species are known.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797320
+    m_Localized: T. rex Tooth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797321
+    m_Localized: Legendary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1849165734797322
+    m_Localized: A Tyrannosaurus rex tooth could reach about 30 cm including its
+      root. Its bite is estimated at tens of thousands of newtons, among the strongest
+      of any land animal.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
